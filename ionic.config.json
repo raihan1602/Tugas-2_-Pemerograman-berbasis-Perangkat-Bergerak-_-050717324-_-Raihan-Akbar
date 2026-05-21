@@ -1,0 +1,7 @@
+{
+  "name": "ionicCuaca",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
